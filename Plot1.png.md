@@ -1,0 +1,1 @@
+![](http://clarifyingcomplexideas.com/wp-content/uploads/2016/01/plot1.png)
